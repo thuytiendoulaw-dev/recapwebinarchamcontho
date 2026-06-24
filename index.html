@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giải Đáp Trước Webinar Chăm Sóc Con Thơ | Healthier VietinBank</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Giải đáp các câu hỏi trước Webinar Chăm sóc con thơ (0-6 tuổi) cho người bận rộn. Chuỗi nâng cao chỉ số hạnh phúc cho nhân viên VietinBank.">
+    <meta name="keywords" content="Chăm sóc con thơ, Steiner, Waldorf, VietinBank, Giáo dục sớm, Trẻ mầm non">
+    
+    <!-- Google Fonts: Playfair Display (Serif) & Inter (Sans-Serif) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome v6.4.0 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Cấu hình Tailwind Custom Colors & Fonts -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        sage: {
+                            50: '#f2f5f3',
+                            100: '#e1e8e3',
+                            500: '#8aa391', // Xanh xám xô thơm dịu mát
+                            600: '#6f8675',
+                        },
+                        cream: {
+                            50: '#fdfbf7',
+                            100: '#f9f5eb', // Kem ấm
+                            500: '#e8d5b5',
+                        },
+                        earth: {
+                            100: '#fef1e6',
+                            500: '#d97d54', // Cam đất nhạt
+                            600: '#bf6540',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom CSS cho Hiệu ứng Lật Thẻ (3D Flip) -->
+    <style>
+        /* Smooth scrolling cho toàn trang */
+        html { scroll-behavior: smooth; }
+
+        /* Tiện ích 3D */
+        .perspective-1000 { perspective: 1000px; }
+        .transform-style-3d { transform-style: preserve-3d; }
+        .backface-hidden { backface-visibility: hidden; }
+        
+        /* Trạng thái lật */
+        .rotate-y-180 { transform: rotateY(180deg); }
+        
+        /* Hiệu ứng chuyển đổi (transition) mượt mà */
+        .flip-transition { transition: transform 0.8s cubic-bezier(0.4, 0.2, 0.2, 1); }
+
+        /* Tùy chỉnh thanh cuộn nội bộ cho thẻ */
+        .custom-scrollbar::-webkit-scrollbar { width: 6px; }
+        .custom-scrollbar::-webkit-scrollbar-track { background: transparent; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background-color: #d97d54; border-radius: 20px; }
+    </style>
+</head>
+<body class="font-sans text-gray-800 bg-cream-50 antialiased selection:bg-earth-500 selection:text-white">
+
+    <!-- 1. Thanh Menu Điều Hướng (Sticky Navigation Bar) -->
+    <nav class="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-md border-b border-sage-100 transition-all duration-300 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <img src="logo healthiervtb (1).png" alt="Healthier VietinBank Logo" class="h-12 w-auto object-contain" 
+                         onerror="this.style.display='none'; document.getElementById('logo-fallback').classList.remove('hidden');">
+                    <!-- Cơ chế dự phòng khi lỗi ảnh -->
+                    <div id="logo-fallback" class="hidden flex flex-col justify-center">
+                        <span class="font-serif font-bold text-lg text-sage-600 leading-tight">HEALTHIER VIETINBANK</span>
+                        <span class="text-xs text-earth-500 tracking-wider">Healthy Mind • Healthy Life</span>
+                    </div>
+                </div>
+                <!-- Nút Hành Động -->
+                <div>
+                    <a href="#qa-section" class="inline-flex items-center justify-center px-6 py-2.5 border border-transparent text-sm font-medium rounded-full text-white bg-earth-500 hover:bg-earth-600 shadow-md hover:shadow-lg transition-all duration-300 transform hover:-translate-y-0.5">
+                        <i class="fa-solid fa-comments mr-2"></i> Khám phá Hỏi & Đáp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. Phần Đầu Trang (Hero Header Section) -->
+    <header class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden bg-gradient-to-br from-cream-100 via-white to-sage-50">
+        <!-- Khối tròn trang trí làm mờ ảo -->
+        <div class="absolute top-0 left-0 w-72 h-72 bg-earth-100 rounded-full mix-blend-multiply filter blur-3xl opacity-70 animate-blob"></div>
+        <div class="absolute top-0 right-0 w-72 h-72 bg-sage-100 rounded-full mix-blend-multiply filter blur-3xl opacity-70 animate-blob animation-delay-2000"></div>
+        <div class="absolute -bottom-8 left-20 w-72 h-72 bg-cream-500 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-blob animation-delay-4000"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="inline-block mb-4 px-4 py-1.5 rounded-full bg-sage-100 text-sage-600 text-sm font-semibold tracking-wide border border-sage-500/20">
+                <i class="fa-regular fa-calendar-check mr-2"></i>Hoạt động nâng cao chỉ số hạnh phúc
+            </div>
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-serif font-bold text-gray-900 mb-6 leading-tight">
+                Giải Đáp Trước Webinar <br class="hidden md:block">
+                <span class="text-earth-600">Chăm Sóc Con Thơ (0-6 tuổi)</span>
+            </h1>
+            <p class="mt-4 text-xl text-gray-600 max-w-2xl mx-auto font-light mb-10">
+                Dành cho cha mẹ bận rộn. Cùng xây dựng nền tảng vững chắc để trẻ lớn lên trong hạnh phúc và khỏe mạnh từ thể chất đến tinh thần.
+            </p>
+            
+            <!-- Quick Jump Buttons -->
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                <a href="#steiner-philosophy" class="w-full sm:w-auto px-8 py-3 rounded-full bg-white text-sage-600 font-medium border border-sage-200 shadow-sm hover:shadow-md hover:border-sage-500 hover:text-sage-700 transition-all">
+                    <i class="fa-solid fa-leaf mr-2"></i>Triết lý Steiner
+                </a>
+                <a href="#qa-section" class="w-full sm:w-auto px-8 py-3 rounded-full bg-earth-500 text-white font-medium shadow-md hover:bg-earth-600 hover:shadow-lg transition-all">
+                    <i class="fa-solid fa-layer-group mr-2"></i>Hỏi Đáp Thẻ Lật
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. Phần 1: Sơ Lược Triết Lý Giáo Dục Steiner-Waldorf -->
+    <section id="steiner-philosophy" class="py-20 bg-sage-50 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-serif font-bold text-gray-900 mb-4">Giá Trị Cốt Lõi Từ Triết Lý Steiner-Waldorf</h2>
+                <div class="w-24 h-1 bg-sage-500 mx-auto rounded-full"></div>
+            </div>
+
+            <!-- Lưới 2 cột -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12 mb-16">
+                <!-- Điểm 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-sage-100 hover:shadow-md transition-shadow">
+                    <div class="w-14 h-14 bg-cream-100 rounded-full flex items-center justify-center text-earth-500 text-2xl mb-6">
+                        <i class="fa-solid fa-clock-rotate-left"></i>
+                    </div>
+                    <h3 class="text-xl font-serif font-bold text-gray-900 mb-3">Sức mạnh của Nhịp điệu</h3>
+                    <p class="text-gray-600 leading-relaxed">Giúp trẻ mầm non có cảm giác an toàn sâu thẳm trong tiềm thức, giảm bớt căng thẳng quấy khóc không rõ nguyên nhân nhờ hoạt động ăn, chơi, ngủ lặp lại nhất quán.</p>
+                </div>
+                <!-- Điểm 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-sage-100 hover:shadow-md transition-shadow">
+                    <div class="w-14 h-14 bg-cream-100 rounded-full flex items-center justify-center text-earth-500 text-2xl mb-6">
+                        <i class="fa-solid fa-seedling"></i>
+                    </div>
+                    <h3 class="text-xl font-serif font-bold text-gray-900 mb-3">Giáo dục qua Gương mẫu & Bắt chước</h3>
+                    <p class="text-gray-600 leading-relaxed">Trẻ học bằng cách bắt chước môi trường xung quanh. Một người lớn an yên, bình tĩnh và nhất quán chính là "giáo cụ" tốt nhất cho sự phát triển của trẻ.</p>
+                </div>
+                <!-- Điểm 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-sage-100 hover:shadow-md transition-shadow">
+                    <div class="w-14 h-14 bg-cream-100 rounded-full flex items-center justify-center text-earth-500 text-2xl mb-6">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    </div>
+                    <h3 class="text-xl font-serif font-bold text-gray-900 mb-3">Tôn trọng Trí tưởng tượng</h3>
+                    <p class="text-gray-600 leading-relaxed">Trẻ 4-6 tuổi sống mạnh mẽ bằng biểu tượng. Việc hạn chế áp đặt phân tích logic, máy móc quá sớm giúp không làm nghèo nàn thế giới nội tâm phong phú của trẻ.</p>
+                </div>
+                <!-- Điểm 4 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-sage-100 hover:shadow-md transition-shadow">
+                    <div class="w-14 h-14 bg-cream-100 rounded-full flex items-center justify-center text-earth-500 text-2xl mb-6">
+                        <i class="fa-solid fa-person-running"></i>
+                    </div>
+                    <h3 class="text-xl font-serif font-bold text-gray-900 mb-3">Vận động để Kiến tạo Ý chí</h3>
+                    <p class="text-gray-600 leading-relaxed">Hoạt động tự do ngoài thiên nhiên và đôi bàn tay được làm việc giúp trẻ mầm non phát triển thể chất vững chắc và định hình ý chí độc lập khỏe mạnh.</p>
+                </div>
+            </div>
+
+            <!-- Blockquote -->
+            <div class="max-w-4xl mx-auto bg-white rounded-3xl p-8 md:p-12 shadow-sm border-l-8 border-earth-500 relative">
+                <i class="fa-solid fa-quote-left text-6xl text-cream-500 absolute top-6 left-8 opacity-40"></i>
+                <blockquote class="relative z-10">
+                    <p class="text-xl md:text-2xl font-serif italic text-gray-700 leading-relaxed text-center">
+                        "Nhiệm vụ tối thượng của giáo dục không phải là nhồi nhét kiến thức sẵn có, mà là giúp trẻ khai mở những năng lực tiềm ẩn bên trong, để khi lớn lên, con có thể tự bước đi trên con đường của riêng mình bằng lòng can đảm và sự tự tin."
+                    </p>
+                    <footer class="mt-6 text-center text-earth-600 font-semibold uppercase tracking-widest text-sm">
+                        — Triết lý Steiner-Waldorf —
+                    </footer>
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Phần 2: Giải Đáp Các Câu Hỏi (Q&A Card Flip) -->
+    <section id="qa-section" class="py-24 bg-cream-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Tiêu đề & Cụm Nút Điều Khiển -->
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-serif font-bold text-gray-900 mb-4">Góc Giải Đáp Cho Cha Mẹ</h2>
+                <p class="text-gray-600 mb-8 max-w-2xl mx-auto">Bấm vào từng thẻ câu hỏi dưới đây để lật xem câu trả lời chi tiết.</p>
+                
+                <div class="inline-flex flex-col sm:flex-row bg-white rounded-2xl p-2 shadow-sm border border-gray-200">
+                    <button onclick="flipAllCards(false)" class="px-6 py-2.5 rounded-xl text-sm font-medium text-gray-700 hover:bg-cream-100 transition-colors focus:outline-none">
+                        <i class="fa-solid fa-border-all mr-2"></i>Xem toàn bộ Câu hỏi
+                    </button>
+                    <div class="hidden sm:block w-px bg-gray-200 mx-2 my-2"></div>
+                    <button onclick="flipAllCards(true)" class="px-6 py-2.5 rounded-xl text-sm font-medium text-earth-600 hover:bg-earth-100 transition-colors focus:outline-none">
+                        <i class="fa-solid fa-layer-group mr-2"></i>Lật xem toàn bộ Đáp án
+                    </button>
+                </div>
+            </div>
+
+            <!-- Vùng chứa Grid Các Thẻ (Sẽ được chèn bằng JavaScript) -->
+            <div id="cards-container" class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Thẻ lật sẽ xuất hiện ở đây -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Phần Chân Trang (Footer) -->
+    <footer class="bg-stone-900 text-stone-300 py-16 border-t-4 border-earth-500">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-12">
+                
+                <!-- Logo & Giới thiệu -->
+                <div class="md:col-span-5 space-y-6">
+                    <div class="bg-white p-3 rounded-xl inline-block">
+                        <img src="logo healthiervtb (1).png" alt="Logo Footer" class="h-10 w-auto" 
+                             onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
+                        <div class="hidden font-serif font-bold text-sage-600">HEALTHIER VIETINBANK</div>
+                    </div>
+                    <p class="text-stone-400 leading-relaxed text-sm pr-4">
+                        Buổi chia sẻ nằm trong chuỗi hoạt động nâng cao hạnh phúc toàn diện cho cán bộ nhân viên VietinBank. Cùng nhau xây dựng nền tảng vững chắc cho thế hệ tương lai.
+                    </p>
+                </div>
+
+                <!-- Liên hệ -->
+                <div class="md:col-span-4 space-y-4">
+                    <h4 class="text-white font-serif font-bold text-lg uppercase tracking-wider mb-4">Liên hệ Ban Tổ Chức</h4>
+                    <ul class="space-y-3">
+                        <li class="flex items-center space-x-3 text-sm">
+                            <i class="fa-solid fa-envelope text-earth-500"></i>
+                            <a href="mailto:healthiervtb@vietinbank.vn" class="hover:text-earth-400 transition-colors">healthiervtb@vietinbank.vn</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Nguồn tham khảo -->
+                <div class="md:col-span-3 space-y-4">
+                    <h4 class="text-white font-serif font-bold text-lg uppercase tracking-wider mb-4">Nguồn Tham Khảo</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li><span class="hover:text-sage-400 transition-colors cursor-pointer"><i class="fa-solid fa-angle-right text-sage-500 mr-2"></i>Sách Giáo dục Steiner</span></li>
+                        <li><span class="hover:text-sage-400 transition-colors cursor-pointer"><i class="fa-solid fa-angle-right text-sage-500 mr-2"></i>Hiệp hội Waldorf</span></li>
+                        <li><span class="hover:text-sage-400 transition-colors cursor-pointer"><i class="fa-solid fa-angle-right text-sage-500 mr-2"></i>Tâm lý học trẻ em</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mt-12 pt-8 border-t border-stone-800 text-center flex flex-col md:flex-row justify-between items-center text-sm text-stone-500">
+                <p>&copy; 2026 Webinar Chăm Sóc Con Thơ. Toàn bộ nội dung mang tính giáo dục và chia sẻ kinh nghiệm lành mạnh.</p>
+                <div class="mt-4 md:mt-0 flex space-x-4">
+                    <div class="w-8 h-8 rounded-full bg-stone-800 flex items-center justify-center hover:bg-earth-500 hover:text-white transition-colors cursor-pointer"><i class="fa-brands fa-facebook-f"></i></div>
+                    <div class="w-8 h-8 rounded-full bg-stone-800 flex items-center justify-center hover:bg-earth-500 hover:text-white transition-colors cursor-pointer"><i class="fa-brands fa-youtube"></i></div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 6. Nút To Top Button -->
+    <button id="backToTopBtn" class="fixed bottom-8 right-8 z-50 p-4 rounded-full bg-sage-600 text-white shadow-xl opacity-0 translate-y-10 transition-all duration-300 hover:bg-sage-700 hover:shadow-2xl focus:outline-none hidden" aria-label="Lên đầu trang">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript Xử Lý Logic -->
+    <script>
+        // Dữ liệu 9 Câu Hỏi và Trả Lời theo đúng yêu cầu
+        const qaData = [
+            {
+                id: 1,
+                ageGroup: "Trẻ dưới 1 tuổi",
+                question: "Chế độ ăn uống như thế nào là phù hợp để đảm bảo dinh dưỡng cho trẻ dưới 1 tuổi theo từng giai đoạn?",
+                answer: "Sữa mẹ nên là nguồn dinh dưỡng chính trong 6 tháng đầu và khi trẻ bắt đầu tập bò, việc bắt đầu ăn dặm để bổ sung sắt và các dưỡng chất khác là cần thiết và cũng là để cơ hàm của trẻ được kích thích để chuẩn bị cho việc tập nói.",
+                colorClass: "bg-blue-100 text-blue-700 border-blue-200"
+            },
+            {
+                id: 2,
+                ageGroup: "Sơ sinh & Năm đầu",
+                question: "Làm sao để xử lý nhẹ nhàng và bớt căng thẳng khi con hay quấy khóc vào khung giờ cố định (8-9 giờ tối) không rõ nguyên nhân?",
+                answer: "Việc quấy khóc vào buổi tối thường cho thấy ban ngày trẻ bị căng thẳng một điều gì đó chưa được giải toả. Hãy tìm hiểu kĩ nguyên nhân!",
+                colorClass: "bg-teal-100 text-teal-700 border-teal-200"
+            },
+            {
+                id: 3,
+                ageGroup: "Mầm non (0-6 tuổi)",
+                question: "Làm sao để con được lớn lên trong hạnh phúc và biết cách tự bảo vệ mình?",
+                answer: "<ul class='list-disc pl-5 space-y-2'><li>Nhịp điệu</li><li>Tình yêu</li><li>Hoạt động chân tay thoải mái ở độ tuổi mầm non (việc bắt trẻ ngồi một chỗ liên tục khiến trẻ không phát triển được ý chí để lớn lên lành mạnh và tự biết bảo vệ mình).</li></ul>",
+                colorClass: "bg-green-100 text-green-700 border-green-200"
+            },
+            {
+                id: 4,
+                ageGroup: "Giai đoạn tưởng tượng",
+                question: "Nên cư xử như thế nào khi con thường xuyên kể những câu chuyện không có thật như thật?",
+                answer: "<div class='space-y-3'><strong>Phân biệt hai trường hợp:</strong><br><strong>Trường hợp 1 (Đang sống trong trí tưởng tượng):</strong> Bé 4-6 tuổi nói: <em>'Con vừa gặp nàng tiên, cưỡi rồng bay...'</em>. Đây là điều tự nhiên và lành mạnh. Đừng phủ định hay đồng tình thái quá, hãy khuyến khích: <em>'Con kể tiếp mẹ nghe xem nào!'</em>.<br><strong>Trường hợp 2 (Cố tình che giấu):</strong> Làm vỡ cốc bảo mèo làm. Đừng thẩm vấn dồn ép. Hãy nhẹ nhàng chỉ ra thực tế và cùng giải quyết: <em>'Mẹ thấy cốc rơi từ tay con. Giờ mẹ con mình cùng dọn nhé!'</em>.<br><hr class='border-earth-300 my-2'><p class='italic text-sm'>Điều làm tổn thương trẻ không phải trí tưởng tượng, mà là người lớn phá vỡ nó bằng thái độ duy lý quá sớm. Tránh vội vã gọi con là nói dối.</p></div>",
+                colorClass: "bg-purple-100 text-purple-700 border-purple-200"
+            },
+            {
+                id: 5,
+                ageGroup: "Mẫu giáo lớn",
+                question: "Làm thế nào để cải thiện sự nhút nhát, giúp con tự tin hơn và chủ động chia sẻ?",
+                answer: "Cần xét xem trẻ nhút nhát do thận trọng ít nói bẩm sinh (không cần can thiệp) hay do bị tổn thương, phán xét nhiều (<em>'con làm sai rồi'</em>, <em>'dốt thế'</em>,...). Không có đứa trẻ dốt, chỉ có cách dạy chưa đúng. Hãy nhìn nhận sự nhút nhát này có một phần trách nhiệm của người lớn.<br><br>Hãy <strong>liên tục khích lệ con</strong> bằng cách chỉ ra điểm mạnh thực tế: <em>'Mẹ tự hào vì con luôn thận trọng trước khi nói...'</em> hoặc <em>'Con tuy ít nói nhưng lại rất biết chăm sóc, yêu thương bố mẹ...'</em>",
+                colorClass: "bg-pink-100 text-pink-700 border-pink-200"
+            },
+            {
+                id: 6,
+                ageGroup: "Chuẩn bị vào lớp 1",
+                question: "Làm thế nào để tạo thói quen chủ động ngồi vào bàn học cho bé khi con chỉ thích chơi?",
+                answer: "<ul class='list-disc pl-5 space-y-2'><li>Cho con có đủ thời gian chơi tự do để con bớt 'thèm chơi'.</li><li>Tạo nhịp điệu sinh hoạt đều đặn mỗi ngày là cách tốt giúp con tự giác ngồi vào bàn học.</li><li>Không biến việc học hành trở thành áp lực khiến bàn học trở thành nơi tra tấn tinh thần trẻ.</li><li>Hỗ trợ trẻ hiểu bản chất vấn đề để giúp trẻ có phương pháp tự học tốt nhất thay vì chỉ học mẹo ở trường.</li></ul>",
+                colorClass: "bg-indigo-100 text-indigo-700 border-indigo-200"
+            },
+            {
+                id: 7,
+                ageGroup: "Tiền tiểu học",
+                question: "Làm sao cải thiện 'cuộc chiến' căng thẳng mỗi tối khi kèm con học bài (con khóc lóc, mẹ gào rát cổ)?",
+                answer: "<div class='bg-earth-100/50 p-3 rounded-lg border border-earth-200'><strong class='text-earth-700'>Áp dụng bộ giải pháp:</strong><br>1. Cho con chơi đủ.<br>2. Thiết lập nhịp điệu sinh hoạt đều đặn.<br>3. Không biến việc học thành áp lực tra tấn tinh thần trẻ.<br>4. Hỗ trợ trẻ hiểu bản chất sâu xa của kiến thức thay vì học mẹo.</div>",
+                colorClass: "bg-rose-100 text-rose-700 border-rose-200"
+            },
+            {
+                id: 8,
+                ageGroup: "Trẻ đã đi học",
+                question: "Làm sao để con có thể tự học ở nhà hiệu quả dưới sự giám sát từ xa của mẹ?",
+                answer: "<div class='bg-earth-100/50 p-3 rounded-lg border border-earth-200'><strong class='text-earth-700'>Áp dụng bộ giải pháp cốt lõi:</strong><br>1. Đảm bảo thời gian chơi tự do cân bằng.<br>2. Nhịp điệu sinh hoạt đều đặn (giờ nào việc nấy).<br>3. Bỏ áp lực điểm số, không biến bàn học thành nơi tra tấn.<br>4. Hướng dẫn con cách tự tư duy bản chất thay vì giải giùm hoặc học vẹt.</div>",
+                colorClass: "bg-orange-100 text-orange-700 border-orange-200"
+            },
+            {
+                id: 9,
+                ageGroup: "Dành cho cha mẹ",
+                question: "Làm thế nào để cha mẹ tự tin hơn trong việc định hướng những việc quan trọng cho tương lai của con?",
+                answer: "<p class='leading-relaxed font-medium text-gray-800'>Bố mẹ cần định vị rõ điều gì là quan trọng nhất cho tương lai của con: Tiền bạc? Địa vị? Nhà cửa? Hay chiều sâu nội tâm, bản lĩnh, sự yêu thương chính mình và mọi người?</p><br><p class='italic text-earth-700'>Khi xác định rõ được hệ giá trị cốt lõi cuối cùng mình muốn hướng đến, mọi nỗ lực định hướng cho con sẽ tự khắc trở nên rõ ràng và vô cùng nhẹ nhàng.</p>",
+                colorClass: "bg-yellow-100 text-yellow-700 border-yellow-200"
+            }
+        ];
+
+        // 1. Hàm Render các thẻ bài ra HTML
+        const container = document.getElementById('cards-container');
+        
+        qaData.forEach(item => {
+            const cardHTML = `
+                <div class="card-container perspective-1000 w-full h-[320px] cursor-pointer group" onclick="toggleFlip(this)">
+                    <div class="card-wrapper relative w-full h-full transform-style-3d flip-transition shadow-md rounded-2xl group-hover:shadow-xl">
+                        
+                        <!-- MẶT TRƯỚC (CÂU HỎI) -->
+                        <div class="card-front absolute w-full h-full backface-hidden bg-white border-2 border-sage-100 rounded-2xl p-6 flex flex-col justify-between">
+                            <div class="flex justify-between items-start mb-4">
+                                <span class="px-3 py-1 text-xs font-semibold rounded-full border ${item.colorClass}">
+                                    ${item.ageGroup}
+                                </span>
+                                <span class="text-3xl font-serif text-sage-200 font-bold opacity-50 italic">#${item.id}</span>
+                            </div>
+                            <div class="flex-grow flex items-center justify-center">
+                                <h3 class="text-lg md:text-xl font-serif font-bold text-gray-800 text-center leading-snug">
+                                    "${item.question}"
+                                </h3>
+                            </div>
+                            <div class="text-center mt-4 text-sage-500 text-sm flex items-center justify-center">
+                                <i class="fa-solid fa-rotate mr-2 animate-spin-slow"></i> Nhấp để lật xem đáp án
+                            </div>
+                        </div>
+
+                        <!-- MẶT SAU (ĐÁP ÁN) -->
+                        <div class="card-back absolute w-full h-full backface-hidden rotate-y-180 bg-earth-100 border-2 border-earth-400 rounded-2xl p-6 flex flex-col">
+                            <div class="flex justify-between items-center mb-4 pb-2 border-b border-earth-300">
+                                <span class="text-sm font-bold font-serif text-earth-700"><i class="fa-solid fa-lightbulb text-yellow-500 mr-2"></i> Đáp án</span>
+                                <i class="fa-solid fa-rotate-left text-earth-400 text-sm"></i>
+                            </div>
+                            <!-- Nội dung cuộn được nếu quá dài -->
+                            <div class="flex-grow overflow-y-auto custom-scrollbar pr-2 text-gray-700 text-sm md:text-base leading-relaxed">
+                                ${item.answer}
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            `;
+            container.insertAdjacentHTML('beforeend', cardHTML);
+        });
+
+        // 2. Hàm xử lý sự kiện click lật thẻ đơn lẻ
+        function toggleFlip(element) {
+            const wrapper = element.querySelector('.card-wrapper');
+            wrapper.classList.toggle('rotate-y-180');
+        }
+
+        // 3. Hàm xử lý nút "Lật tất cả" / "Úp tất cả"
+        function flipAllCards(showAnswers) {
+            const wrappers = document.querySelectorAll('.card-wrapper');
+            wrappers.forEach(wrapper => {
+                if (showAnswers) {
+                    wrapper.classList.add('rotate-y-180');
+                } else {
+                    wrapper.classList.remove('rotate-y-180');
+                }
+            });
+        }
+
+        // 4. Xử lý Nút Lên Đầu Trang (Back to Top)
+        const backToTopBtn = document.getElementById('backToTopBtn');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 400) {
+                backToTopBtn.classList.remove('hidden');
+                // Timeout nhỏ để hiệu ứng trượt hoạt động mượt
+                setTimeout(() => {
+                    backToTopBtn.classList.remove('opacity-0', 'translate-y-10');
+                    backToTopBtn.classList.add('opacity-100', 'translate-y-0');
+                }, 10);
+            } else {
+                backToTopBtn.classList.remove('opacity-100', 'translate-y-0');
+                backToTopBtn.classList.add('opacity-0', 'translate-y-10');
+                setTimeout(() => {
+                    backToTopBtn.classList.add('hidden');
+                }, 300); // Đợi kết thúc transition
+            }
+        });
+
+        backToTopBtn.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+    </script>
+</body>
+</html>
